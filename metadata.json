@@ -1,0 +1,9 @@
+{
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "name": "CYBE.",
+  "description": "AI-Powered Cyber Assistant."
+}
